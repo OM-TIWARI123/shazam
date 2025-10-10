@@ -16,7 +16,7 @@ function convertToWav(inputPath, outPath, sampleRate = 22050) {
   execFileSync('ffmpeg', ['-y', '-i', inputPath, '-ac', '1', '-ar', String(sampleRate), outPath], { stdio: 'ignore' });
 }
 
-// ---------- read wav file and return { sampleRate, samples: Float64Array } ----------
+
 async function readWavFile(wavPath) {
   const buffer = fs.readFileSync(wavPath);
   const audioData = await WavDecoder.decode(buffer); // returns sampleRate, channelData[]

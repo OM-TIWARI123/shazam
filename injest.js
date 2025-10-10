@@ -61,3 +61,4 @@ async function ingestFolder(songsDir = 'songs') {
 }
 
 ingestFolder().catch(err => { console.error('Ingest error:', err); process.exit(1); });
+0.  
